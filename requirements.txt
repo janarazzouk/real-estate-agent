@@ -38,7 +38,7 @@ python-dotenv==1.2.2
 referencing==0.37.0
 requests==2.33.1
 rpds-py==0.30.0
-scikit-learn==1.8.0
+scikit-learn==1.6.1
 scipy==1.17.1
 six==1.17.0
 smmap==5.0.3
@@ -54,3 +54,4 @@ typing-inspection==0.4.2
 typing_extensions==4.15.0
 urllib3==2.6.3
 uvicorn==0.44.0
+google-genai==1.71.0
